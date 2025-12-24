@@ -66,6 +66,13 @@
 		56FDB947240840620018004C /* LockViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FDB946240840620018004C /* LockViewController.swift */; };
 		56FDB949240947E70018004C /* BirthdayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FDB948240947E70018004C /* BirthdayViewController.swift */; };
 		56FFD28F25B4F4A300F1611A /* CallDirectoryNumber.swift in Sources */ = {isa = PBXBuildFile; fileRef = 561B7C5B25B4D114005ABB43 /* CallDirectoryNumber.swift */; };
+		6BFDB89E2EF45D28000AE3E2 /* User.swift .swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB89D2EF45D28000AE3E2 /* User.swift .swift */; };
+		6BFDB8A02EF45DD1000AE3E2 /* UserRole.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB89F2EF45DD1000AE3E2 /* UserRole.swift */; };
+		6BFDB8A22EF45E17000AE3E2 /* DanceClass.swift .swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB8A12EF45E17000AE3E2 /* DanceClass.swift .swift */; };
+		6BFDB8A42EF45E4D000AE3E2 /* Booking.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB8A32EF45E4D000AE3E2 /* Booking.swift */; };
+		6BFDB8A92EF460DF000AE3E2 /* MockDataService.swift .swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB8A82EF460DF000AE3E2 /* MockDataService.swift .swift */; };
+		6BFDB8AB2EF462AF000AE3E2 /* ClassListViewModel.swift .swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB8AA2EF462AF000AE3E2 /* ClassListViewModel.swift .swift */; };
+		6BFDB8AF2EF46390000AE3E2 /* ClassListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BFDB8AE2EF46390000AE3E2 /* ClassListViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -104,7 +111,7 @@
 		563D8AC123C52E1300A759E3 /* VoucherDetailsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoucherDetailsViewController.swift; sourceTree = "<group>"; };
 		563D8AC323C52E2100A759E3 /* VoucherEditViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoucherEditViewController.swift; sourceTree = "<group>"; };
 		563D8AC523C52E6800A759E3 /* VoucherTableViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoucherTableViewController.swift; sourceTree = "<group>"; };
-		563FEE8020FFD6C500DFD7B7 /* customerdb.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = customerdb.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		563FEE8020FFD6C500DFD7B7 /* Dance CRM .app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Dance CRM .app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		563FEE8320FFD6C500DFD7B7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		563FEE8820FFD6C500DFD7B7 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		563FEE8A20FFD6C600DFD7B7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -175,6 +182,13 @@
 		56FDB946240840620018004C /* LockViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockViewController.swift; sourceTree = "<group>"; };
 		56FDB948240947E70018004C /* BirthdayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BirthdayViewController.swift; sourceTree = "<group>"; };
 		56FFD29425B6179C00F1611A /* CustomerDatabaseDirectory.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CustomerDatabaseDirectory.entitlements; sourceTree = "<group>"; };
+		6BFDB89D2EF45D28000AE3E2 /* User.swift .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "User.swift .swift"; sourceTree = "<group>"; };
+		6BFDB89F2EF45DD1000AE3E2 /* UserRole.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserRole.swift; sourceTree = "<group>"; };
+		6BFDB8A12EF45E17000AE3E2 /* DanceClass.swift .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DanceClass.swift .swift"; sourceTree = "<group>"; };
+		6BFDB8A32EF45E4D000AE3E2 /* Booking.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Booking.swift; sourceTree = "<group>"; };
+		6BFDB8A82EF460DF000AE3E2 /* MockDataService.swift .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MockDataService.swift .swift"; sourceTree = "<group>"; };
+		6BFDB8AA2EF462AF000AE3E2 /* ClassListViewModel.swift .swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ClassListViewModel.swift .swift"; sourceTree = "<group>"; };
+		6BFDB8AE2EF46390000AE3E2 /* ClassListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClassListViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -198,6 +212,10 @@
 		563FEE7720FFD6C500DFD7B7 = {
 			isa = PBXGroup;
 			children = (
+				6BFDB8A72EF45F3E000AE3E2 /* Services */,
+				6BFDB8A62EF45F26000AE3E2 /* ViewModels */,
+				6BFDB8A52EF45F08000AE3E2 /* Views */,
+				6BFDB89C2EF45C60000AE3E2 /* Models  */,
 				563FEE8220FFD6C500DFD7B7 /* customerdb */,
 				568DFA912550AE9100546F6B /* CustomerDatabaseDirectory */,
 				563FEE8120FFD6C500DFD7B7 /* Products */,
@@ -207,7 +225,7 @@
 		563FEE8120FFD6C500DFD7B7 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				563FEE8020FFD6C500DFD7B7 /* customerdb.app */,
+				563FEE8020FFD6C500DFD7B7 /* Dance CRM .app */,
 				568DFA902550AE9100546F6B /* CustomerDatabaseDirectory.appex */,
 			);
 			name = Products;
@@ -311,12 +329,47 @@
 			path = SwiftCSV;
 			sourceTree = "<group>";
 		};
+		6BFDB89C2EF45C60000AE3E2 /* Models  */ = {
+			isa = PBXGroup;
+			children = (
+				6BFDB89D2EF45D28000AE3E2 /* User.swift .swift */,
+				6BFDB89F2EF45DD1000AE3E2 /* UserRole.swift */,
+				6BFDB8A12EF45E17000AE3E2 /* DanceClass.swift .swift */,
+				6BFDB8A32EF45E4D000AE3E2 /* Booking.swift */,
+			);
+			path = "Models ";
+			sourceTree = "<group>";
+		};
+		6BFDB8A52EF45F08000AE3E2 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6BFDB8AE2EF46390000AE3E2 /* ClassListViewController.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		6BFDB8A62EF45F26000AE3E2 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6BFDB8AA2EF462AF000AE3E2 /* ClassListViewModel.swift .swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		6BFDB8A72EF45F3E000AE3E2 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				6BFDB8A82EF460DF000AE3E2 /* MockDataService.swift .swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		563FEE7F20FFD6C500DFD7B7 /* customerdb */ = {
+		563FEE7F20FFD6C500DFD7B7 /* Dance CRM  */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 563FEE9220FFD6C600DFD7B7 /* Build configuration list for PBXNativeTarget "customerdb" */;
+			buildConfigurationList = 563FEE9220FFD6C600DFD7B7 /* Build configuration list for PBXNativeTarget "Dance CRM " */;
 			buildPhases = (
 				563FEE7C20FFD6C500DFD7B7 /* Sources */,
 				563FEE7D20FFD6C500DFD7B7 /* Frameworks */,
@@ -328,9 +381,9 @@
 			dependencies = (
 				568DFA962550AE9100546F6B /* PBXTargetDependency */,
 			);
-			name = customerdb;
+			name = "Dance CRM ";
 			productName = customerdb;
-			productReference = 563FEE8020FFD6C500DFD7B7 /* customerdb.app */;
+			productReference = 563FEE8020FFD6C500DFD7B7 /* Dance CRM .app */;
 			productType = "com.apple.product-type.application";
 		};
 		568DFA8F2550AE9100546F6B /* CustomerDatabaseDirectory */ = {
@@ -369,7 +422,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 563FEE7B20FFD6C500DFD7B7 /* Build configuration list for PBXProject "customerdb" */;
+			buildConfigurationList = 563FEE7B20FFD6C500DFD7B7 /* Build configuration list for PBXProject "Dance CRM " */;
 			compatibilityVersion = "Xcode 9.3";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -387,7 +440,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				563FEE7F20FFD6C500DFD7B7 /* customerdb */,
+				563FEE7F20FFD6C500DFD7B7 /* Dance CRM  */,
 				568DFA8F2550AE9100546F6B /* CustomerDatabaseDirectory */,
 			);
 		};
@@ -428,8 +481,10 @@
 				56DDADC923E8AF5000879CBD /* SyncInfoViewController.swift in Sources */,
 				569E145523748EFA007BFAF0 /* Voucher.swift in Sources */,
 				569E14432371EA9E007BFAF0 /* MainViewController.swift in Sources */,
+				6BFDB8A92EF460DF000AE3E2 /* MockDataService.swift .swift in Sources */,
 				563D8AC423C52E2100A759E3 /* VoucherEditViewController.swift in Sources */,
 				562A8BB1249BA20A003CB9C4 /* DocumentPickers.swift in Sources */,
+				6BFDB8AB2EF462AF000AE3E2 /* ClassListViewModel.swift .swift in Sources */,
 				56DDADC723E780DC00879CBD /* Description.swift in Sources */,
 				569E144E23745792007BFAF0 /* CustomerDatabase.swift in Sources */,
 				563D8AC223C52E1300A759E3 /* VoucherDetailsViewController.swift in Sources */,
@@ -446,6 +501,7 @@
 				563FEE8420FFD6C500DFD7B7 /* AppDelegate.swift in Sources */,
 				56DDADC223E780DC00879CBD /* Parser.swift in Sources */,
 				569E145323748DFF007BFAF0 /* KeyValueItem.swift in Sources */,
+				6BFDB8A02EF45DD1000AE3E2 /* UserRole.swift in Sources */,
 				56F4E60D24B1D64C002F5569 /* AppointmentViewController.swift in Sources */,
 				56B34E7724802FF600DEDEA4 /* QuotedPrintable.swift in Sources */,
 				56DDADC523E780DC00879CBD /* EnumeratedView.swift in Sources */,
@@ -456,13 +512,17 @@
 				56DDADC623E780DC00879CBD /* CSV.swift in Sources */,
 				564EC39E27BEEDDA00C7BE81 /* TextViewViewController.swift in Sources */,
 				56F4E60F24B1D660002F5569 /* AppointmentEditViewController.swift in Sources */,
+				6BFDB8A42EF45E4D000AE3E2 /* Booking.swift in Sources */,
 				56FDB94524083CB60018004C /* InputOnlyModeViewController.swift in Sources */,
 				56DDADC323E780DC00879CBD /* ParsingState.swift in Sources */,
+				6BFDB8AF2EF46390000AE3E2 /* ClassListViewController.swift in Sources */,
 				56DDADC423E780DC00879CBD /* NamedView.swift in Sources */,
 				56D51FCC2392C7A70097DBDE /* SettingsViewController.swift in Sources */,
 				568DFAB1255200F900546F6B /* CallDirectoryDatabase.swift in Sources */,
 				562A8BB724A67DF5003CB9C4 /* CustomerFile.swift in Sources */,
+				6BFDB89E2EF45D28000AE3E2 /* User.swift .swift in Sources */,
 				56D51FCA2392C7810097DBDE /* InfoViewController.swift in Sources */,
+				6BFDB8A22EF45E17000AE3E2 /* DanceClass.swift .swift in Sources */,
 				562A8BB524A66FEB003CB9C4 /* CustomerCalendar.swift in Sources */,
 				56FDB947240840620018004C /* LockViewController.swift in Sources */,
 				56FDB94323FDC54A0018004C /* CustomerVcfWriter.swift in Sources */,
@@ -672,19 +732,22 @@
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_ENTITLEMENTS = customerdb/customerdb.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 44;
-				DEVELOPMENT_TEAM = 96G8V7UY3M;
+				DEVELOPMENT_TEAM = TMT5N9NUFZ;
 				INFOPLIST_FILE = customerdb/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 3.7.2;
-				PRODUCT_BUNDLE_IDENTIFIER = systems.sieber.customerdb;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dancecrm.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -696,19 +759,22 @@
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
 				CODE_SIGN_ENTITLEMENTS = customerdb/customerdb.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 44;
-				DEVELOPMENT_TEAM = 96G8V7UY3M;
+				DEVELOPMENT_TEAM = TMT5N9NUFZ;
 				INFOPLIST_FILE = customerdb/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 3.7.2;
-				PRODUCT_BUNDLE_IDENTIFIER = systems.sieber.customerdb;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dancecrm.app;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
 				SUPPORTS_MACCATALYST = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -722,9 +788,9 @@
 				CODE_SIGN_ENTITLEMENTS = CustomerDatabaseDirectory/CustomerDatabaseDirectory.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 44;
-				DEVELOPMENT_TEAM = 96G8V7UY3M;
+				DEVELOPMENT_TEAM = TMT5N9NUFZ;
 				INFOPLIST_FILE = CustomerDatabaseDirectory/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -733,7 +799,7 @@
 				MARKETING_VERSION = 3.7.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = systems.sieber.customerdb.CustomerDatabaseDirectory;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dancecrm.app.customerdatabase;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -748,9 +814,9 @@
 				CODE_SIGN_ENTITLEMENTS = CustomerDatabaseDirectory/CustomerDatabaseDirectory.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 44;
-				DEVELOPMENT_TEAM = 96G8V7UY3M;
+				DEVELOPMENT_TEAM = TMT5N9NUFZ;
 				INFOPLIST_FILE = CustomerDatabaseDirectory/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -758,7 +824,7 @@
 				);
 				MARKETING_VERSION = 3.7.2;
 				MTL_FAST_MATH = YES;
-				PRODUCT_BUNDLE_IDENTIFIER = systems.sieber.customerdb.CustomerDatabaseDirectory;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dancecrm.app.customerdatabase;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SKIP_INSTALL = YES;
 				SWIFT_VERSION = 5.0;
@@ -769,7 +835,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		563FEE7B20FFD6C500DFD7B7 /* Build configuration list for PBXProject "customerdb" */ = {
+		563FEE7B20FFD6C500DFD7B7 /* Build configuration list for PBXProject "Dance CRM " */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				563FEE9020FFD6C600DFD7B7 /* Debug */,
@@ -778,7 +844,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		563FEE9220FFD6C600DFD7B7 /* Build configuration list for PBXNativeTarget "customerdb" */ = {
+		563FEE9220FFD6C600DFD7B7 /* Build configuration list for PBXNativeTarget "Dance CRM " */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				563FEE9320FFD6C600DFD7B7 /* Debug */,

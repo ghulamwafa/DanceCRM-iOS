@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "563FEE7F20FFD6C500DFD7B7"
-               BuildableName = "customerdb.app"
-               BlueprintName = "customerdb"
-               ReferencedContainer = "container:customerdb.xcodeproj">
+               BuildableName = "Dance CRM .app"
+               BlueprintName = "Dance CRM "
+               ReferencedContainer = "container:Dance CRM .xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "563FEE7F20FFD6C500DFD7B7"
-            BuildableName = "customerdb.app"
-            BlueprintName = "customerdb"
-            ReferencedContainer = "container:customerdb.xcodeproj">
+            BuildableName = "Dance CRM .app"
+            BlueprintName = "Dance CRM "
+            ReferencedContainer = "container:Dance CRM .xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -62,9 +62,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "563FEE7F20FFD6C500DFD7B7"
-            BuildableName = "customerdb.app"
-            BlueprintName = "customerdb"
-            ReferencedContainer = "container:customerdb.xcodeproj">
+            BuildableName = "Dance CRM .app"
+            BlueprintName = "Dance CRM "
+            ReferencedContainer = "container:Dance CRM .xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
